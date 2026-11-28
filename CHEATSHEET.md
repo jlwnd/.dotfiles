@@ -77,3 +77,58 @@ If you'd rather use the `<leader>pf` / `<C-p>` mappings shown above, you can add
 *   `]c` / `[c`: Jump to the next/previous git hunk (change) in the file.
 *   `<leader>hp`: Preview the git diff (hunk) under the cursor in a floating window.
 *   `<leader>tb`: Toggle git blame for the current line (shows who wrote the line and when).
+
+---
+
+## 🪟 tmux Keybindings
+
+*Setup is [Oh my tmux!](https://github.com/gpakosz/.tmux). `<prefix>` is `C-b` (`C-a` also works).*
+
+### 🗂️ Sessions
+*   `tmux` / `tmux attach`: Start a new session / attach to an existing one (shell commands).
+*   `<prefix> C-c`: Create a new session.
+*   `<prefix> d`: Detach from the session (it keeps running).
+*   `<prefix> s`: Pick a session from a tree.
+*   `<prefix> $`: Rename the session.
+*   `<prefix> C-f`: Find a session by name and switch to it.
+*   `<prefix> S-Tab`: Switch to the last session.
+
+### 🧾 Windows
+*   `<prefix> c`: New window.
+*   `<prefix> ,`: Rename the window.
+*   `<prefix> 1`…`9`, `0`: Jump to window 1–9, or 10.
+*   `<prefix> C-h`: Previous window.
+*   `<prefix> Tab`: Last active window.
+*   `<prefix> w`: Pick a window from a tree.
+*   `<prefix> C-S-H` / `C-S-L`: Move the window left / right.
+*   `<prefix> &`: Close the window (asks first).
+
+### 🔲 Panes
+*   `<prefix> -`: Split into top and bottom.
+*   `<prefix> _`: Split into left and right.
+*   `C-h` / `C-j` / `C-k` / `C-l` (no prefix): Move left / down / up / right between panes. Inside Neovim these keys go to Neovim, so use the prefixed version below.
+*   `<prefix> h` / `j` / `k` / `l`: Move between panes.
+*   `<prefix> H` / `J` / `K` / `L`: Resize the pane.
+*   `<prefix> <` / `>`: Swap with the previous / next pane.
+*   `<prefix> +`: Maximize the pane into its own window (press again to restore).
+*   `<prefix> z`: Zoom / unzoom the pane.
+*   `<prefix> Space`: Cycle through layouts.
+*   `<prefix> x`: Close the pane (asks first).
+*   `<prefix> C-l`: Clear the screen (since plain `C-l` moves between panes).
+
+### 📋 Copy Mode (vi keys)
+*   `<prefix> Enter` or `<prefix> [`: Enter copy mode.
+*   `v`: Start selection. `C-v`: Toggle rectangle selection.
+*   `y`: Copy to the system clipboard and exit.
+*   `H` / `L`: Jump to the start / end of the line.
+*   `/` / `?`: Search down / up. `n` / `N`: Next / previous match.
+*   `Esc` or `q`: Leave copy mode.
+*   `<prefix> p`: Paste. `<prefix> P`: Choose which buffer to paste.
+
+### 💾 Plugins & Config
+*   `<prefix> C-s` / `C-r`: Save / restore sessions (tmux-resurrect). Sessions are also saved every 15 minutes and restored automatically.
+*   `<prefix> m`: Toggle mouse support (on by default).
+*   `<prefix> e`: Edit the local config and reload it.
+*   `<prefix> r`: Reload the config.
+*   `<prefix> I` / `u` / `M-u`: Install / update / uninstall plugins (TPM).
+*   `<prefix> ?`: List keybindings.
