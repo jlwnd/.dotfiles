@@ -15,6 +15,7 @@ return {
                 "gopls",
                 "basedpyright",
 		"ruff",
+                "clangd",
 	    },
             handlers = {
                 function(server_name)
